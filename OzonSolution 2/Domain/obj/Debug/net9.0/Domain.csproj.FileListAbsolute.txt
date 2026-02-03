@@ -1,0 +1,44 @@
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+C:/Users/khusrav/source/repos/OzonSolution/Domain/bin/Debug/net9.0/Domain.deps.json
+C:/Users/khusrav/source/repos/OzonSolution/Domain/bin/Debug/net9.0/Domain.dll
+C:/Users/khusrav/source/repos/OzonSolution/Domain/bin/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.dll
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/refint/Domain.dll
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/source/repos/OzonSolution/Domain/obj/Debug/net9.0/ref/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/bin/Debug/net9.0/Domain.deps.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/bin/Debug/net9.0/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/bin/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/refint/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Domain/obj/Debug/net9.0/ref/Domain.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Domain/obj/Debug/net9.0/ref/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Domain/obj/Debug/net9.0/ref/Domain.dll

@@ -1,0 +1,51 @@
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.AssemblyReference.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfoInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfo.cs
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.CoreCompileInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Infrastructure.deps.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Infrastructure.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Infrastructure.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Application.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Application.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/bin/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastr.15EFFBFE.Up2Date
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/refint/Infrastructure.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/Infrastructure.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Infrastructure/obj/Debug/net9.0/ref/Infrastructure.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.deps.json
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Application.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Application.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.AssemblyReference.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfoInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfo.cs
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastr.15EFFBFE.Up2Date
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/refint/Infrastructure.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.pdb
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Infrastructure/obj/Debug/net9.0/ref/Infrastructure.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.deps.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Infrastructure.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Application.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Application.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/bin/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.AssemblyReference.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfoInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfo.cs
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastr.15EFFBFE.Up2Date
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/refint/Infrastructure.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/Infrastructure.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Infrastructure/obj/Debug/net9.0/ref/Infrastructure.dll

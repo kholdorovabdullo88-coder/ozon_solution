@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Application",
+    "\\Application\\Interface",
+    "\\Application\\Interface\\Services",
+    "\\Application\\Services",
+    "\\Domain",
+    "\\Infrastructure",
+    "\\Infrastructure\\Repositories",
+    "\\Presentation",
+    "\\Presentation\\Controllers"
+  ],
+  "SelectedNode": "\\Presentation\\Controllers\\ProductController.cs",
+  "PreviewInSolutionExplorer": false
+}

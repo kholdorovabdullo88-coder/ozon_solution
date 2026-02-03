@@ -1,0 +1,143 @@
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.csproj.AssemblyReference.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfoInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfo.cs
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.csproj.CoreCompileInputs.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/appsettings.Development.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/appsettings.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.staticwebassets.endpoints.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.exe
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.deps.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.runtimeconfig.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Presentation.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/DevOne.Security.Cryptography.BCrypt.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/BCrypt.Net-Core.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Mapster.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Mapster.Core.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Mapster.DependencyInjection.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Microsoft.OpenApi.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Npgsql.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Application.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Domain.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Infrastructure.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Application.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Infrastructure.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/bin/Debug/net9.0/Domain.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/scopedcss/bundle/Presentation.styles.css
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/staticwebassets.build.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/staticwebassets.build.json.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/staticwebassets.development.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/staticwebassets.upToDateCheck.txt
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presenta.BC777DBE.Up2Date
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/refint/Presentation.dll
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.pdb
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/Presentation.genruntimeconfig.cache
+C:/Users/khusrav/OneDrive/Desktop/OzonSolution 2/OzonSolution/Presentation/obj/Debug/net9.0/ref/Presentation.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.csproj.AssemblyReference.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfoInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfo.cs
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.MvcApplicationPartsAssemblyInfo.cs
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.MvcApplicationPartsAssemblyInfo.cache
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/refint/Presentation.dll
+/Users/shahlojaborova/Downloads/Telegram Desktop/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/appsettings.Development.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation.staticwebassets.endpoints.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/appsettings.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation.deps.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation.runtimeconfig.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Presentation.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/DevOne.Security.Cryptography.BCrypt.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/BCrypt.Net-Core.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Mapster.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Mapster.Core.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Mapster.DependencyInjection.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Npgsql.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Application.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Domain.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Infrastructure.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Application.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Infrastructure.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/bin/Debug/net9.0/Domain.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.csproj.AssemblyReference.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfoInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.AssemblyInfo.cs
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.csproj.CoreCompileInputs.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.MvcApplicationPartsAssemblyInfo.cs
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.MvcApplicationPartsAssemblyInfo.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/scopedcss/bundle/Presentation.styles.css
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/staticwebassets.build.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/staticwebassets.development.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presenta.BC777DBE.Up2Date
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/refint/Presentation.dll
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.pdb
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/Presentation.genruntimeconfig.cache
+/Users/shahlojaborova/IO Academy/projects/HR2/OzonSolution 2/Presentation/obj/Debug/net9.0/ref/Presentation.dll

@@ -1,0 +1,836 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\ordercleanupbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\ordercleanupbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\configurations\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\configurations\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\admincategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\admincategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\dtos\\responses\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\dtos\\responses\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\dtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\dtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\dtos\\requests\\updateorderstatusrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\dtos\\requests\\updateorderstatusrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\apibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\apibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\mappers\\registermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\mappers\\registermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\services\\iauthservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\services\\iauthservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\interface\\repositories\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\interface\\repositories\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\dtos\\requests\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\dtos\\requests\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\adminproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\adminproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\controllers\\adminordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\adminordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\presentation\\middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16F1DE6-F324-4A9B-953B-B188C3C19DD8}|Presentation\\Presentation.csproj|solutionrelative:presentation\\middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847AFB33-9B59-4CCB-A59F-23D029D8DEF0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|solutionrelative:domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|solutionrelative:domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\domain\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|solutionrelative:domain\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E81EB-EFD3-4642-A634-295F12A73141}|Domain\\Domain.csproj|solutionrelative:domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|c:\\users\\khusrav\\onedrive\\desktop\\ozonsolution 2\\ozonsolution\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09BC7E8F-CBA3-4FE2-8711-4ECA79EBB09C}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T14:19:07.538Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\CartService.cs",
+              "RelativeToolTip": "Application\\Services\\CartService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:15:40.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderCleanupBackgroundService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\OrderCleanupBackgroundService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\OrderCleanupBackgroundService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\OrderCleanupBackgroundService.cs",
+              "RelativeToolTip": "Application\\Services\\OrderCleanupBackgroundService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:21:19.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "Application\\Services\\OrderService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFkAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:17:38.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\appsettings.json*",
+              "RelativeToolTip": "Presentation\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T11:30:55.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Data\\AppDbContext.cs*",
+              "RelativeToolTip": "Infrastructure\\Data\\AppDbContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:00:17.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:23:12.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Configurations\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "Presentation\\Configurations\\ConfigureServices.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Configurations\\ConfigureServices.cs",
+              "RelativeToolTip": "Presentation\\Configurations\\ConfigureServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:26:17.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T12:00:10.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAEEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:25:51.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:17:36.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminCategoryController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\AdminCategoryController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminCategoryController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\AdminCategoryController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:26:26.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAnwCwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:02:35.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Presentation\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Presentation\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T11:29:40.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:02:06.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthControllers.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AuthControllers.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\AuthControllers.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AuthControllers.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\AuthControllers.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:16:42.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\CategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\CategoryResponseDto.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\CategoryResponseDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\CategoryResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:59:07.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T12:02:00.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Responses\\OrderResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\Responses\\OrderResponseDto.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Responses\\OrderResponseDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\Responses\\OrderResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:50:30.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateOrderStatusRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Requests\\UpdateOrderStatusRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\Requests\\UpdateOrderStatusRequestDto.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Requests\\UpdateOrderStatusRequestDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\Requests\\UpdateOrderStatusRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:55:59.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Application\\Interface\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:08:18.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Application\\Interface\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:08:37.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Application\\Interface\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:08:21.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "Application\\Interface\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:59:16.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IOrderService.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:17:09.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApiBaseController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\ApiBaseController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\ApiBaseController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\ApiBaseController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\ApiBaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:16:33.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterMapper.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Mappers\\RegisterMapper.cs",
+              "RelativeDocumentMoniker": "Application\\Mappers\\RegisterMapper.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Mappers\\RegisterMapper.cs",
+              "RelativeToolTip": "Application\\Mappers\\RegisterMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:16:29.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:01:06.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IProductService.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:14:22.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IJwtService.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:13:42.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IFileService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\IFileService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IFileService.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:13:36.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:13:33.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAuthServices.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IAuthServices.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Services\\IAuthServices.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Services\\IAuthServices.cs",
+              "RelativeToolTip": "Application\\Interface\\Services\\IAuthServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:08:44.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\Repositories\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Interface\\Repositories\\ICartRepository.cs",
+              "RelativeToolTip": "Application\\Interface\\Repositories\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:12:14.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OrderRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Requests\\OrderRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\Requests\\OrderRequestDto.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Dtos\\Requests\\OrderRequestDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\Requests\\OrderRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:49:16.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AdminProductController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminProductController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\AdminProductController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminProductController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\AdminProductController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:16:34.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminOrderController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\AdminOrderController.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Controllers\\AdminOrderController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\AdminOrderController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:16:32.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Presentation\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Presentation\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Presentation\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:49:04.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:25:28.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:31:58.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T15:36:34.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Product.cs",
+              "RelativeToolTip": "Domain\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:31:41.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Order.cs",
+              "RelativeToolTip": "Domain\\Models\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:15:12.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\Cart.cs",
+              "RelativeToolTip": "Domain\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:56:38.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Domain\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:56:35.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:40:45.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\JwtService.cs",
+              "RelativeToolTip": "Application\\Services\\JwtService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:26:25.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\FileService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\FileService.cs",
+              "RelativeToolTip": "Application\\Services\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:26:24.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Application\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:23:24.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\khusrav\\OneDrive\\Desktop\\OzonSolution 2\\OzonSolution\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T12:28:46.342Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
